@@ -1,7 +1,9 @@
 import javax.swing.*;
 
 public class GameFrame extends JFrame {
-    public GameFrame() {
+    public String playerName;
 
+    public GameFrame(String playerName) {
+        
     }
 }
